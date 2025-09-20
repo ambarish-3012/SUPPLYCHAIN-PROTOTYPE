@@ -1,0 +1,6 @@
+po_id,supplier,origin_port,dest_port,eta_planned,value,priority
+PO001,SupplierA,Chennai,Mumbai,2025-09-20,500000,H
+PO002,SupplierB,Chennai,Singapore,2025-09-22,200000,M
+PO003,SupplierC,Delhi,London,2025-09-25,300000,L
+PO004,SupplierD,Chennai,Dubai,2025-09-28,450000,H
+PO005,SupplierE,Colombo,Chennai,2025-09-24,150000,M
